@@ -1,1 +1,0 @@
-[HOME](https://github.com/taolian/git-tutorial/wiki)
