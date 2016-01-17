@@ -1,1 +1,1 @@
-*[HOME](https://github.com/taolian/git-tutorial/wiki)
+[HOME](https://github.com/taolian/git-tutorial/wiki)
